@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-03 09:33+0200\n"
-"PO-Revision-Date: 2023-11-28 11:03+0000\n"
-"Last-Translator: Mahmoud Aljouhari <mapgohary@gmail.com>\n"
+"PO-Revision-Date: 2026-05-20 00:00+0000\n"
+"Last-Translator: Ryan Bush <ryan@rpbush.com>\n"
 "Language-Team: Arabic <http://translate.tandoor.dev/projects/tandoor/recipes-"
 "backend/ar/>\n"
 "Language: ar\n"
@@ -28,11 +28,11 @@ msgstr "الإفتراضي"
 msgid ""
 "To prevent duplicates recipes with the same name as existing ones are "
 "ignored. Check this box to import everything."
-msgstr ""
+msgstr "لمنع التكرار، يتم تجاهل الوصفات التي لها نفس اسم الوصفات الموجودة. حدّد هذا المربع لاستيراد كل شيء."
 
 #: .\cookbook\forms.py:120
 msgid "Maximum number of users for this space reached."
-msgstr ""
+msgstr "تم الوصول إلى الحد الأقصى لعدد المستخدمين في هذه المساحة."
 
 #: .\cookbook\forms.py:126
 msgid "Email address already taken!"
@@ -42,7 +42,7 @@ msgstr "عنوان البريد الإلكتروني مأخوذ مسبقاً!"
 msgid ""
 "An email address is not required but if present the invite link will be sent "
 "to the user."
-msgstr ""
+msgstr "عنوان البريد الإلكتروني غير مطلوب، لكن إن وُجد فسيتم إرسال رابط الدعوة إلى المستخدم."
 
 #: .\cookbook\forms.py:149
 msgid "Name already taken."
@@ -56,12 +56,12 @@ msgstr "قبول الشروط والخصوصيات"
 msgid ""
 "In order to prevent spam, the requested email was not send. Please wait a "
 "few minutes and try again."
-msgstr ""
+msgstr "لمنع البريد المزعج، لم يتم إرسال البريد المطلوب. يرجى الانتظار بضع دقائق والمحاولة مرة أخرى."
 
 #: .\cookbook\helper\permission_helper.py:215
 #: .\cookbook\helper\permission_helper.py:236 .\cookbook\views\views.py:149
 msgid "You are not logged in and therefore cannot view this page!"
-msgstr ""
+msgstr "لم تسجّل الدخول، لذلك لا يمكنك عرض هذه الصفحة!"
 
 #: .\cookbook\helper\permission_helper.py:218
 #: .\cookbook\helper\permission_helper.py:223
@@ -74,110 +74,109 @@ msgstr ""
 #: .\cookbook\helper\permission_helper.py:420
 #: .\cookbook\helper\permission_helper.py:436
 msgid "You do not have the required permissions to view this page!"
-msgstr ""
+msgstr "لا تملك الصلاحيات المطلوبة لعرض هذه الصفحة!"
 
 #: .\cookbook\helper\permission_helper.py:241
 #: .\cookbook\helper\permission_helper.py:264
 #: .\cookbook\helper\permission_helper.py:294
 #: .\cookbook\helper\permission_helper.py:309
 msgid "You cannot interact with this object as it is not owned by you!"
-msgstr ""
+msgstr "لا يمكنك التفاعل مع هذا العنصر لأنه ليس ملكًا لك!"
 
 #: .\cookbook\helper\permission_helper.py:323
 msgid ""
 "You cannot interact with this object because you are not in the same "
 "household as the user who created it!"
-msgstr ""
+msgstr "لا يمكنك التفاعل مع هذا العنصر لأنك لست في نفس منزل المستخدم الذي أنشأه!"
 
 #: .\cookbook\helper\permission_helper.py:505
 msgid "You have reached the maximum number of recipes for your space."
-msgstr ""
+msgstr "لقد وصلت إلى الحد الأقصى لعدد الوصفات في مساحتك."
 
 #: .\cookbook\helper\permission_helper.py:517
 msgid "You have more users than allowed in your space."
-msgstr ""
+msgstr "لديك عدد مستخدمين أكبر من المسموح به في مساحتك."
 
 #: .\cookbook\helper\recipe_url_import.py:312
-#, fuzzy
 #| msgid "Use fractions"
 msgid "reverse rotation"
-msgstr "إستخدم الكسور"
+msgstr "تقليب عكسي"
 
 #: .\cookbook\helper\recipe_url_import.py:313
 msgid "careful rotation"
-msgstr ""
+msgstr "تقليب لطيف"
 
 #: .\cookbook\helper\recipe_url_import.py:314
 msgid "knead"
-msgstr ""
+msgstr "عجن"
 
 #: .\cookbook\helper\recipe_url_import.py:315
 msgid "thicken"
-msgstr ""
+msgstr "تكثيف"
 
 #: .\cookbook\helper\recipe_url_import.py:316
 msgid "warm up"
-msgstr ""
+msgstr "تسخين"
 
 #: .\cookbook\helper\recipe_url_import.py:317
 msgid "ferment"
-msgstr ""
+msgstr "تخمير"
 
 #: .\cookbook\helper\recipe_url_import.py:318
 msgid "slow cook"
-msgstr ""
+msgstr "طهي بطيء"
 
 #: .\cookbook\helper\recipe_url_import.py:319
 msgid "egg boiler"
-msgstr ""
+msgstr "سلّاقة بيض"
 
 #: .\cookbook\helper\recipe_url_import.py:320
 msgid "kettle"
-msgstr ""
+msgstr "غلاية"
 
 #: .\cookbook\helper\recipe_url_import.py:321
 msgid "blend"
-msgstr ""
+msgstr "خلط"
 
 #: .\cookbook\helper\recipe_url_import.py:322
 msgid "pre-clean"
-msgstr ""
+msgstr "تنظيف مسبق"
 
 #: .\cookbook\helper\recipe_url_import.py:323
 msgid "high temperature"
-msgstr ""
+msgstr "حرارة عالية"
 
 #: .\cookbook\helper\recipe_url_import.py:324
 msgid "rice cooker"
-msgstr ""
+msgstr "طبّاخة أرز"
 
 #: .\cookbook\helper\recipe_url_import.py:325
 msgid "caramelize"
-msgstr ""
+msgstr "كرملة"
 
 #: .\cookbook\helper\recipe_url_import.py:326
 msgid "peeler"
-msgstr ""
+msgstr "مقشّرة"
 
 #: .\cookbook\helper\recipe_url_import.py:327
 msgid "slicer"
-msgstr ""
+msgstr "مقطّعة"
 
 #: .\cookbook\helper\recipe_url_import.py:328
 msgid "grater"
-msgstr ""
+msgstr "مبشرة"
 
 #: .\cookbook\helper\recipe_url_import.py:329
 msgid "spiralizer"
-msgstr ""
+msgstr "مبرومة (سبيرالايزر)"
 
 #: .\cookbook\helper\recipe_url_import.py:330
 msgid "sous-vide"
-msgstr ""
+msgstr "طهي تحت الفراغ (سوفيد)"
 
 #: .\cookbook\helper\shopping_helper.py:154
 msgid "You must supply a servings size"
-msgstr ""
+msgstr "يجب توفير عدد الحصص"
 
 #: .\cookbook\helper\template_helper.py:135
 #: .\cookbook\helper\template_helper.py:137
@@ -185,7 +184,7 @@ msgstr ""
 #: .\cookbook\helper\template_helper.py:141
 #: .\cookbook\helper\template_helper.py:143
 msgid "Could not parse template code."
-msgstr ""
+msgstr "تعذّر تحليل رمز القالب."
 
 #: .\cookbook\integration\copymethat.py:44
 #: .\cookbook\integration\melarecipes.py:37
@@ -194,81 +193,80 @@ msgstr "مفضل"
 
 #: .\cookbook\integration\copymethat.py:50
 msgid "I made this"
-msgstr ""
+msgstr "لقد أعددت هذه"
 
 #: .\cookbook\integration\integration.py:233
 msgid ""
 "Importer expected a .zip file. Did you choose the correct importer type for "
 "your data ?"
-msgstr ""
+msgstr "المستورِد كان يتوقع ملف .zip. هل اخترت نوع المستورِد الصحيح لبياناتك؟"
 
 #: .\cookbook\integration\integration.py:235
 msgid ""
 "An unexpected error occurred during the import. Please make sure you have "
 "uploaded a valid file."
-msgstr ""
+msgstr "حدث خطأ غير متوقع أثناء الاستيراد. يرجى التأكد من أنك رفعت ملفًا صالحًا."
 
 #: .\cookbook\integration\integration.py:239
 msgid "The following recipes were ignored because they already existed:"
-msgstr ""
+msgstr "تم تجاهل الوصفات التالية لأنها كانت موجودة بالفعل:"
 
 #: .\cookbook\integration\integration.py:242
 #, python-format
 msgid "Imported %s recipes."
-msgstr ""
+msgstr "تم استيراد %s وصفة."
 
 #: .\cookbook\integration\mealie1.py:242
 #: .\cookbook\migrations\0190_auto_20230525_1506.py:20
 msgid "Calories"
-msgstr ""
+msgstr "السعرات الحرارية"
 
 #: .\cookbook\integration\mealie1.py:243
 #: .\cookbook\migrations\0190_auto_20230525_1506.py:18
 msgid "Carbohydrates"
-msgstr ""
+msgstr "الكربوهيدرات"
 
 #: .\cookbook\integration\mealie1.py:244
 msgid "Cholesterol"
-msgstr ""
+msgstr "الكوليسترول"
 
 #: .\cookbook\integration\mealie1.py:245
 #: .\cookbook\migrations\0190_auto_20230525_1506.py:17
 msgid "Fat"
-msgstr ""
+msgstr "الدهون"
 
 #: .\cookbook\integration\mealie1.py:246
 msgid "Fiber"
-msgstr ""
+msgstr "الألياف"
 
 #: .\cookbook\integration\mealie1.py:247
 msgid "Protein"
-msgstr ""
+msgstr "البروتين"
 
 #: .\cookbook\integration\mealie1.py:248
 msgid "Saturated Fat"
-msgstr ""
+msgstr "الدهون المشبعة"
 
 #: .\cookbook\integration\mealie1.py:249
 msgid "Sodium"
-msgstr ""
+msgstr "الصوديوم"
 
 #: .\cookbook\integration\mealie1.py:250
 msgid "Sugar"
-msgstr ""
+msgstr "السكر"
 
 #: .\cookbook\integration\mealie1.py:251
 msgid "Trans Fat"
-msgstr ""
+msgstr "الدهون المتحولة"
 
 #: .\cookbook\integration\mealie1.py:252
 msgid "Unsaturated Fat"
-msgstr ""
+msgstr "الدهون غير المشبعة"
 
 #: .\cookbook\integration\openeats.py:28
-#, fuzzy
 #| msgid "Recipes"
 msgid "Recipe source:"
-msgstr "الوصفات"
+msgstr "مصدر الوصفة:"
 
 #: .\cookbook\integration\paprika.py:47
 msgid "Notes"
@@ -284,13 +282,13 @@ msgstr "مصدر"
 
 #: .\cookbook\integration\pdfexport.py:9
 msgid "Method not implemented in storage integration"
-msgstr ""
+msgstr "الطريقة غير مُنفَّذة في تكامل التخزين"
 
 #: .\cookbook\integration\pdfexport.py:13
 msgid ""
 "PDF export is not currently available. Use your browser's print function "
 "(Ctrl+P) to save recipes as PDF."
-msgstr ""
+msgstr "تصدير PDF غير متاح حاليًا. استخدم وظيفة الطباعة في متصفحك (Ctrl+P) لحفظ الوصفات بصيغة PDF."
 
 #: .\cookbook\integration\recettetek.py:52
 #: .\cookbook\integration\recipekeeper.py:70
@@ -299,47 +297,47 @@ msgstr "مستورد من"
 
 #: .\cookbook\integration\saffron.py:23
 msgid "Servings"
-msgstr ""
+msgstr "الحصص"
 
 #: .\cookbook\integration\saffron.py:25
 msgid "Waiting time"
-msgstr ""
+msgstr "وقت الانتظار"
 
 #: .\cookbook\integration\saffron.py:27
 msgid "Preparation Time"
-msgstr ""
+msgstr "وقت التحضير"
 
 #: .\cookbook\integration\saffron.py:29 .\cookbook\templates\index.html:6
 msgid "Cookbook"
-msgstr ""
+msgstr "كتاب وصفات"
 
 #: .\cookbook\integration\saffron.py:31
 msgid "Section"
-msgstr ""
+msgstr "قسم"
 
 #: .\cookbook\management\commands\fix_duplicate_properties.py:15
 msgid "Fixes foods with "
-msgstr ""
+msgstr "يصلح الأطعمة التي تحتوي على "
 
 #: .\cookbook\management\commands\rebuildindex.py:14
 msgid "Rebuilds full text search index on Recipe"
-msgstr ""
+msgstr "يعيد بناء فهرس البحث بالنص الكامل على الوصفات"
 
 #: .\cookbook\management\commands\rebuildindex.py:18
 msgid "Only Postgresql databases use full text search, no index to rebuild"
-msgstr ""
+msgstr "البحث بالنص الكامل يعمل فقط مع قواعد بيانات PostgreSQL، لا يوجد فهرس لإعادة بنائه"
 
 #: .\cookbook\management\commands\rebuildindex.py:29
 msgid "Recipe index rebuild complete."
-msgstr ""
+msgstr "اكتمل بناء فهرس الوصفات."
 
 #: .\cookbook\management\commands\rebuildindex.py:31
 msgid "Recipe index rebuild failed."
-msgstr ""
+msgstr "فشل بناء فهرس الوصفات."
 
 #: .\cookbook\migrations\0047_auto_20200602_1133.py:14
 msgid "Breakfast"
-msgstr ""
+msgstr "الإفطار"
 
 #: .\cookbook\migrations\0047_auto_20200602_1133.py:19
 msgid "Lunch"
@@ -358,21 +356,21 @@ msgstr "اخرى"
 #: .\cookbook\migrations\0190_auto_20230525_1506.py:18
 #: .\cookbook\migrations\0190_auto_20230525_1506.py:19
 msgid "g"
-msgstr ""
+msgstr "غ"
 
 #: .\cookbook\migrations\0190_auto_20230525_1506.py:19
 msgid "Proteins"
-msgstr ""
+msgstr "البروتينات"
 
 #: .\cookbook\migrations\0190_auto_20230525_1506.py:20
 msgid "kcal"
-msgstr ""
+msgstr "سعرة حرارية"
 
 #: .\cookbook\models.py:313
 msgid ""
 "Maximum file storage for space in MB. 0 for unlimited, -1 to disable file "
 "upload."
-msgstr ""
+msgstr "الحد الأقصى لتخزين الملفات للمساحة بالميجابايت. 0 للأي حد، -1 لتعطيل رفع الملفات."
 
 #: .\cookbook\models.py:513
 msgid "Search"
@@ -380,11 +378,11 @@ msgstr "ابحث"
 
 #: .\cookbook\models.py:514
 msgid "Meal-Plan"
-msgstr ""
+msgstr "خطة الوجبات"
 
 #: .\cookbook\models.py:515
 msgid "Books"
-msgstr ""
+msgstr "الكتب"
 
 #: .\cookbook\models.py:516 .\cookbook\views\views.py:477
 #: .\cookbook\views\views.py:478
@@ -392,26 +390,25 @@ msgid "Shopping"
 msgstr "التسوق"
 
 #: .\cookbook\models.py:998
-#, fuzzy
 #| msgid "Automations"
 msgid "Nutrition"
-msgstr "الأتمتات"
+msgstr "التغذية"
 
 #: .\cookbook\models.py:999
 msgid "Allergen"
-msgstr ""
+msgstr "مسبّب حساسية"
 
 #: .\cookbook\models.py:1000
 msgid "Price"
-msgstr ""
+msgstr "السعر"
 
 #: .\cookbook\models.py:1001
 msgid "Goal"
-msgstr ""
+msgstr "الهدف"
 
 #: .\cookbook\models.py:1407
 msgid "Add"
-msgstr ""
+msgstr "إضافة"
 
 #: .\cookbook\models.py:1408 .\cookbook\templates\account\email.html:43
 #: .\cookbook\templates\socialaccount\connections.html:36
@@ -420,7 +417,7 @@ msgstr "احذف"
 
 #: .\cookbook\models.py:1409
 msgid "Move"
-msgstr ""
+msgstr "نقل"
 
 #: .\cookbook\models.py:1621 .\cookbook\templates\search_info.html:28
 msgid "Simple"
@@ -428,7 +425,7 @@ msgstr "بسيط"
 
 #: .\cookbook\models.py:1622 .\cookbook\templates\search_info.html:33
 msgid "Phrase"
-msgstr ""
+msgstr "عبارة"
 
 #: .\cookbook\models.py:1623 .\cookbook\templates\search_info.html:38
 msgid "Web"
@@ -440,43 +437,43 @@ msgstr "نيء"
 
 #: .\cookbook\models.py:1682
 msgid "Food Alias"
-msgstr ""
+msgstr "اسم بديل للطعام"
 
 #: .\cookbook\models.py:1683
 msgid "Unit Alias"
-msgstr ""
+msgstr "اسم بديل للوحدة"
 
 #: .\cookbook\models.py:1684
 msgid "Keyword Alias"
-msgstr ""
+msgstr "اسم بديل للكلمة المفتاحية"
 
 #: .\cookbook\models.py:1685
 msgid "Description Replace"
-msgstr ""
+msgstr "استبدال الوصف"
 
 #: .\cookbook\models.py:1686
 msgid "Instruction Replace"
-msgstr ""
+msgstr "استبدال التعليمات"
 
 #: .\cookbook\models.py:1687
 msgid "Never Unit"
-msgstr ""
+msgstr "بدون وحدة أبدًا"
 
 #: .\cookbook\models.py:1688
 msgid "Transpose Words"
-msgstr ""
+msgstr "تبديل الكلمات"
 
 #: .\cookbook\models.py:1689
 msgid "Food Replace"
-msgstr ""
+msgstr "استبدال الطعام"
 
 #: .\cookbook\models.py:1690
 msgid "Unit Replace"
-msgstr ""
+msgstr "استبدال الوحدة"
 
 #: .\cookbook\models.py:1691
 msgid "Name Replace"
-msgstr ""
+msgstr "استبدال الاسم"
 
 #: .\cookbook\models.py:1724
 msgid "Recipe"
@@ -484,7 +481,7 @@ msgstr "وصفة"
 
 #: .\cookbook\models.py:1725
 msgid "Food"
-msgstr ""
+msgstr "طعام"
 
 #: .\cookbook\models.py:1726
 msgid "Keyword"
@@ -492,7 +489,7 @@ msgstr "الكلمة الرئيسية"
 
 #: .\cookbook\serializer.py:285
 msgid "File uploads are not enabled for this Space."
-msgstr ""
+msgstr "رفع الملفات غير مفعّل لهذه المساحة."
 
 #: .\cookbook\serializer.py:296
 msgid "You have reached your file upload limit."
@@ -500,81 +497,81 @@ msgstr "لقد وصلت إلى حد تحميل الملف الخاص بك."
 
 #: .\cookbook\serializer.py:304
 msgid "The given file type is not allowed."
-msgstr ""
+msgstr "نوع الملف المعطى غير مسموح به."
 
 #: .\cookbook\serializer.py:444 .\cookbook\views\views.py:97
 msgid ""
 "You have the reached the maximum amount of spaces that can be owned by you."
-msgstr ""
+msgstr "لقد وصلت إلى الحد الأقصى لعدد المساحات التي يمكن أن تمتلكها."
 
 #: .\cookbook\serializer.py:457
 msgid "Space Name must be unique."
-msgstr ""
+msgstr "يجب أن يكون اسم المساحة فريدًا."
 
 #: .\cookbook\serializer.py:505
 msgid "You must select at least one group."
-msgstr ""
+msgstr "يجب اختيار مجموعة واحدة على الأقل."
 
 #: .\cookbook\serializer.py:1838
 msgid "Hello"
-msgstr ""
+msgstr "مرحبًا"
 
 #: .\cookbook\serializer.py:1838
 msgid "You have been invited by "
-msgstr ""
+msgstr "لقد دعاك "
 
 #: .\cookbook\serializer.py:1840
 msgid " to join their Tandoor Recipes space "
-msgstr ""
+msgstr " للانضمام إلى مساحة Tandoor Recipes الخاصة به "
 
 #: .\cookbook\serializer.py:1842
 msgid "Click the following link to activate your account: "
-msgstr ""
+msgstr "انقر على الرابط التالي لتفعيل حسابك: "
 
 #: .\cookbook\serializer.py:1844
 msgid ""
 "If the link does not work use the following code to manually join the space: "
-msgstr ""
+msgstr "إذا لم يعمل الرابط استخدم الرمز التالي للانضمام يدويًا إلى المساحة: "
 
 #: .\cookbook\serializer.py:1846
 msgid "The invitation is valid until "
-msgstr ""
+msgstr "الدعوة صالحة حتى "
 
 #: .\cookbook\serializer.py:1848
 msgid ""
 "Tandoor Recipes is an Open Source recipe manager. Check it out on GitHub "
-msgstr ""
+msgstr "Tandoor Recipes هو مدير وصفات مفتوح المصدر. اطّلع عليه على GitHub "
 
 #: .\cookbook\serializer.py:1851
 msgid "Tandoor Recipes Invite"
-msgstr ""
+msgstr "دعوة Tandoor Recipes"
 
 #: .\cookbook\serializer.py:2057
 msgid "Existing shopping list to update"
-msgstr ""
+msgstr "قائمة التسوّق الحالية المراد تحديثها"
 
 #: .\cookbook\serializer.py:2059
 msgid ""
 "List of ingredient IDs from the recipe to add, if not provided all "
 "ingredients will be added."
-msgstr ""
+msgstr "قائمة بمعرّفات المكوّنات من الوصفة المراد إضافتها، إن لم تُقدَّم ستُضاف جميع المكوّنات."
 
 #: .\cookbook\serializer.py:2061
 msgid ""
 "Providing a list_recipe ID and servings of 0 will delete that shopping list."
-msgstr ""
+msgstr "تقديم معرّف list_recipe وعدد حصص 0 سيحذف قائمة التسوّق تلك."
 
 #: .\cookbook\serializer.py:2070
 msgid "Amount of food to add to the shopping list"
-msgstr ""
+msgstr "كمية الطعام المراد إضافتها إلى قائمة التسوّق"
 
 #: .\cookbook\serializer.py:2072
 msgid "ID of unit to use for the shopping list"
-msgstr ""
+msgstr "معرّف الوحدة المستخدمة لقائمة التسوّق"
 
 #: .\cookbook\serializer.py:2074
 msgid "When set to true will delete all food from active shopping lists."
-msgstr ""
+msgstr "عند ضبطه على true سيحذف كل الأطعمة من قوائم التسوّق النشطة."
 
 #: .\cookbook\templates\404.html:5
 msgid "404 Error"
@@ -582,7 +579,7 @@ msgstr "خطأ 404"
 
 #: .\cookbook\templates\404.html:18
 msgid "The page you are looking for could not be found."
-msgstr ""
+msgstr "لم يتم العثور على الصفحة التي تبحث عنها."
 
 #: .\cookbook\templates\404.html:33
 msgid "Take me Home"
@@ -595,7 +592,7 @@ msgstr "أبلغ عن خطأ"
 #: .\cookbook\templates\account\email.html:6
 #: .\cookbook\templates\account\email.html:10
 msgid "E-mail Addresses"
-msgstr ""
+msgstr "عناوين البريد الإلكتروني"
 
 #: .\cookbook\templates\account\email.html:12
 msgid "The following e-mail addresses are associated with your account:"
@@ -603,11 +600,11 @@ msgstr "عنوان البريد الإلكتروني التالي مرتبط ب�
 
 #: .\cookbook\templates\account\email.html:29
 msgid "Verified"
-msgstr ""
+msgstr "موثَّق"
 
 #: .\cookbook\templates\account\email.html:31
 msgid "Unverified"
-msgstr ""
+msgstr "غير موثَّق"
 
 #: .\cookbook\templates\account\email.html:33
 msgid "Primary"
@@ -619,7 +616,7 @@ msgstr "ضبط كأساسي"
 
 #: .\cookbook\templates\account\email.html:42
 msgid "Re-send Verification"
-msgstr ""
+msgstr "إعادة إرسال التحقق"
 
 #: .\cookbook\templates\account\email.html:51
 msgid "Warning:"
@@ -629,7 +626,7 @@ msgstr "تحذير:"
 msgid ""
 "You currently do not have any e-mail address set up. You should really add "
 "an e-mail address so you can receive notifications, reset your password, etc."
-msgstr ""
+msgstr "لا يوجد لديك حاليًا أي عنوان بريد إلكتروني مُضاف. يُنصح بإضافة بريد إلكتروني لتتمكن من تلقّي الإشعارات وإعادة تعيين كلمة المرور وغير ذلك."
 
 #: .\cookbook\templates\account\email.html:57
 msgid "Add E-mail Address"
@@ -637,16 +634,16 @@ msgstr "أضف عنوان البريد الإلكتروني"
 
 #: .\cookbook\templates\account\email.html:62
 msgid "Add E-mail"
-msgstr ""
+msgstr "إضافة بريد إلكتروني"
 
 #: .\cookbook\templates\account\email.html:72
 msgid "Do you really want to remove the selected e-mail address?"
-msgstr ""
+msgstr "هل تريد فعلًا إزالة عنوان البريد الإلكتروني المحدد؟"
 
 #: .\cookbook\templates\account\email_confirm.html:6
 #: .\cookbook\templates\account\email_confirm.html:10
 msgid "Confirm E-mail Address"
-msgstr ""
+msgstr "تأكيد عنوان البريد الإلكتروني"
 
 #: .\cookbook\templates\account\email_confirm.html:16
 #, python-format
@@ -656,10 +653,13 @@ msgid ""
 "for user %(user_display)s\n"
 "            ."
 msgstr ""
+"يرجى التأكيد بأن\n"
+"            <a href=\"mailto:%(email)s\">%(email)s</a> هو عنوان بريد إلكتروني للمستخدم %(user_display)s\n"
+"            ."
 
 #: .\cookbook\templates\account\email_confirm.html:22
 msgid "Confirm"
-msgstr ""
+msgstr "تأكيد"
 
 #: .\cookbook\templates\account\email_confirm.html:29
 #, python-format
@@ -668,6 +668,8 @@ msgid ""
 "            <a href=\"%(email_url)s\">issue a new e-mail confirmation "
 "request</a>."
 msgstr ""
+"انتهت صلاحية رابط تأكيد البريد الإلكتروني هذا أو أنه غير صالح. يرجى\n"
+"            <a href=\"%(email_url)s\">إصدار طلب تأكيد بريد إلكتروني جديد</a>."
 
 #: .\cookbook\templates\account\login.html:8
 #: .\cookbook\templates\openid\login.html:8
@@ -696,7 +698,7 @@ msgstr "تسجيل"
 
 #: .\cookbook\templates\account\login.html:41
 msgid "Lost your password?"
-msgstr ""
+msgstr "فقدت كلمة المرور؟"
 
 #: .\cookbook\templates\account\login.html:42
 #: .\cookbook\templates\account\password_reset.html:29
@@ -706,11 +708,11 @@ msgstr "إعادة تعيين كلمة المرور الخاصة بي"
 #: .\cookbook\templates\account\login.html:52
 #: .\cookbook\templates\system.html:228
 msgid "Social Login"
-msgstr ""
+msgstr "تسجيل دخول اجتماعي"
 
 #: .\cookbook\templates\account\login.html:53
 msgid "You can use any of the following providers to sign in."
-msgstr ""
+msgstr "يمكنك استخدام أي من المزوّدين التاليين لتسجيل الدخول."
 
 #: .\cookbook\templates\account\logout.html:5
 #: .\cookbook\templates\account\logout.html:9
@@ -720,7 +722,7 @@ msgstr "تسجيل الخروج"
 
 #: .\cookbook\templates\account\logout.html:11
 msgid "Are you sure you want to sign out?"
-msgstr ""
+msgstr "هل أنت متأكد أنك تريد تسجيل الخروج؟"
 
 #: .\cookbook\templates\account\password_change.html:6
 #: .\cookbook\templates\account\password_change.html:10
@@ -741,27 +743,27 @@ msgstr "نسيت كلمة المرور؟"
 #: .\cookbook\templates\account\password_reset_done.html:7
 #: .\cookbook\templates\account\password_reset_done.html:18
 msgid "Password Reset"
-msgstr ""
+msgstr "إعادة تعيين كلمة المرور"
 
 #: .\cookbook\templates\account\password_reset.html:24
 msgid ""
 "Forgotten your password? Enter your e-mail address below, and we'll send you "
 "an e-mail allowing you to reset it."
-msgstr ""
+msgstr "هل نسيت كلمة المرور؟ أدخل عنوان بريدك الإلكتروني أدناه وسنرسل لك بريدًا يتيح لك إعادة تعيينها."
 
 #: .\cookbook\templates\account\password_reset.html:32
 msgid "Password reset is disabled on this instance."
-msgstr ""
+msgstr "إعادة تعيين كلمة المرور معطّلة في هذه النسخة."
 
 #: .\cookbook\templates\account\password_reset_done.html:25
 msgid ""
 "We have sent you an e-mail. Please contact us if you do not receive it "
 "within a few minutes."
-msgstr ""
+msgstr "لقد أرسلنا لك بريدًا إلكترونيًا. يرجى التواصل معنا إذا لم تستلمه خلال بضع دقائق."
 
 #: .\cookbook\templates\account\password_reset_from_key.html:13
 msgid "Bad Token"
-msgstr ""
+msgstr "رمز غير صالح"
 
 #: .\cookbook\templates\account\password_reset_from_key.html:25
 #, python-format
@@ -771,10 +773,12 @@ msgid ""
 "                    Please request a <a href=\"%(passwd_reset_url)s\">new "
 "password reset</a>."
 msgstr ""
+"رابط إعادة تعيين كلمة المرور غير صالح، ربما لأنه استُخدم بالفعل.\n"
+"                    يرجى طلب <a href=\"%(passwd_reset_url)s\">إعادة تعيين جديدة لكلمة المرور</a>."
 
 #: .\cookbook\templates\account\password_reset_from_key.html:33
 msgid "change password"
-msgstr ""
+msgstr "تغيير كلمة المرور"
 
 #: .\cookbook\templates\account\password_reset_from_key.html:36
 #: .\cookbook\templates\account\password_reset_from_key_done.html:19
@@ -797,12 +801,12 @@ msgstr "انشئ حساب"
 
 #: .\cookbook\templates\account\signup.html:41
 msgid "I accept the follwoing"
-msgstr ""
+msgstr "أوافق على ما يلي"
 
 #: .\cookbook\templates\account\signup.html:44
 #: .\cookbook\templates\socialaccount\signup.html:35
 msgid "Terms and Conditions"
-msgstr ""
+msgstr "الشروط والأحكام"
 
 #: .\cookbook\templates\account\signup.html:47
 #: .\cookbook\templates\socialaccount\signup.html:38
@@ -820,44 +824,44 @@ msgstr "إنشاء مستخدم"
 
 #: .\cookbook\templates\account\signup.html:68
 msgid "Already have an account?"
-msgstr ""
+msgstr "هل لديك حساب بالفعل؟"
 
 #: .\cookbook\templates\account\signup_closed.html:5
 #: .\cookbook\templates\account\signup_closed.html:11
 msgid "Sign Up Closed"
-msgstr ""
+msgstr "التسجيل مغلق"
 
 #: .\cookbook\templates\account\signup_closed.html:13
 msgid "We are sorry, but the sign up is currently closed."
-msgstr ""
+msgstr "نأسف، التسجيل مغلق حاليًا."
 
 #: .\cookbook\templates\frontend\tandoor.html:15
 msgid "Tandoor Recipe Manager"
-msgstr ""
+msgstr "مدير وصفات Tandoor"
 
 #: .\cookbook\templates\index.html:28
 msgid "Search recipe ..."
-msgstr ""
+msgstr "ابحث عن وصفة ..."
 
 #: .\cookbook\templates\index.html:43
 msgid "New Recipe"
-msgstr ""
+msgstr "وصفة جديدة"
 
 #: .\cookbook\templates\index.html:46
 msgid "Import Recipe"
-msgstr ""
+msgstr "استيراد وصفة"
 
 #: .\cookbook\templates\index.html:52
 msgid "Advanced Search"
-msgstr ""
+msgstr "بحث متقدم"
 
 #: .\cookbook\templates\index.html:56
 msgid "Reset Search"
-msgstr ""
+msgstr "إعادة تعيين البحث"
 
 #: .\cookbook\templates\index.html:84
 msgid "Last viewed"
-msgstr ""
+msgstr "آخر عرض"
 
 #: .\cookbook\templates\index.html:86
 msgid "Recipes"
@@ -865,12 +869,12 @@ msgstr "الوصفات"
 
 #: .\cookbook\templates\index.html:93
 msgid "Log in to view recipes"
-msgstr ""
+msgstr "سجّل الدخول لعرض الوصفات"
 
 #: .\cookbook\templates\markdown_info.html:5
 #: .\cookbook\templates\markdown_info.html:13
 msgid "Markdown Info"
-msgstr ""
+msgstr "معلومات عن Markdown"
 
 #: .\cookbook\templates\markdown_info.html:14
 msgid ""
@@ -887,54 +891,60 @@ msgid ""
 "below.\n"
 "    "
 msgstr ""
+"\n"
+"        Markdown هي لغة ترميز خفيفة يمكن استخدامها لتنسيق النصوص العادية بسهولة.\n"
+"        يستخدم هذا الموقع مكتبة <a href=\"https://python-markdown.github.io/\" target=\"_blank\">Python Markdown</a> لتحويل النصوص إلى HTML بتنسيق جميل. يمكن العثور على وثائق Markdown الكاملة\n"
+"        <a href=\"https://daringfireball.net/projects/markdown/syntax\" target=\"_blank\">هنا</a>.\n"
+"        فيما يلي وثائق غير كاملة لكنها على الأرجح كافية.\n"
+"    "
 
 #: .\cookbook\templates\markdown_info.html:25
 msgid "Headers"
-msgstr ""
+msgstr "العناوين"
 
 #: .\cookbook\templates\markdown_info.html:54
 msgid "Formatting"
-msgstr ""
+msgstr "التنسيق"
 
 #: .\cookbook\templates\markdown_info.html:56
 #: .\cookbook\templates\markdown_info.html:72
 msgid "Line breaks are inserted by adding two spaces after the end of a line"
-msgstr ""
+msgstr "تُدرَج فواصل الأسطر بإضافة مسافتين بعد نهاية السطر"
 
 #: .\cookbook\templates\markdown_info.html:57
 #: .\cookbook\templates\markdown_info.html:73
 msgid "or by leaving a blank line in between."
-msgstr ""
+msgstr "أو بترك سطر فارغ بينهما."
 
 #: .\cookbook\templates\markdown_info.html:59
 #: .\cookbook\templates\markdown_info.html:74
 msgid "This text is bold"
-msgstr ""
+msgstr "هذا النص عريض"
 
 #: .\cookbook\templates\markdown_info.html:60
 #: .\cookbook\templates\markdown_info.html:75
 msgid "This text is italic"
-msgstr ""
+msgstr "هذا النص مائل"
 
 #: .\cookbook\templates\markdown_info.html:61
 #: .\cookbook\templates\markdown_info.html:77
 msgid "Blockquotes are also possible"
-msgstr ""
+msgstr "الاقتباسات أيضًا ممكنة"
 
 #: .\cookbook\templates\markdown_info.html:84
 msgid "Lists"
-msgstr ""
+msgstr "القوائم"
 
 #: .\cookbook\templates\markdown_info.html:85
 msgid ""
 "Lists can ordered or unordered. It is <b>important to leave a blank line "
 "before the list!</b>"
-msgstr ""
+msgstr "يمكن أن تكون القوائم مرتبة أو غير مرتبة. <b>من المهم ترك سطر فارغ قبل القائمة!</b>"
 
 #: .\cookbook\templates\markdown_info.html:87
 #: .\cookbook\templates\markdown_info.html:108
 msgid "Ordered List"
-msgstr ""
+msgstr "قائمة مرتبة"
 
 #: .\cookbook\templates\markdown_info.html:89
 #: .\cookbook\templates\markdown_info.html:90
@@ -943,12 +953,12 @@ msgstr ""
 #: .\cookbook\templates\markdown_info.html:111
 #: .\cookbook\templates\markdown_info.html:112
 msgid "unordered list item"
-msgstr ""
+msgstr "عنصر قائمة غير مرتبة"
 
 #: .\cookbook\templates\markdown_info.html:93
 #: .\cookbook\templates\markdown_info.html:114
 msgid "Unordered List"
-msgstr ""
+msgstr "قائمة غير مرتبة"
 
 #: .\cookbook\templates\markdown_info.html:95
 #: .\cookbook\templates\markdown_info.html:96
@@ -957,97 +967,97 @@ msgstr ""
 #: .\cookbook\templates\markdown_info.html:117
 #: .\cookbook\templates\markdown_info.html:118
 msgid "ordered list item"
-msgstr ""
+msgstr "عنصر قائمة مرتبة"
 
 #: .\cookbook\templates\markdown_info.html:125
 msgid "Images & Links"
-msgstr ""
+msgstr "الصور والروابط"
 
 #: .\cookbook\templates\markdown_info.html:126
 msgid ""
 "Links can be formatted with Markdown. This application also allows to paste "
 "links directly into markdown fields without any formatting."
-msgstr ""
+msgstr "يمكن تنسيق الروابط باستخدام Markdown. يتيح هذا التطبيق أيضًا لصق الروابط مباشرة في حقول Markdown دون أي تنسيق."
 
 #: .\cookbook\templates\markdown_info.html:132
 #: .\cookbook\templates\markdown_info.html:145
 msgid "This will become an image"
-msgstr ""
+msgstr "سيتحوّل هذا إلى صورة"
 
 #: .\cookbook\templates\markdown_info.html:152
 msgid "Tables"
-msgstr ""
+msgstr "الجداول"
 
 #: .\cookbook\templates\markdown_info.html:153
 msgid ""
 "Markdown tables are hard to create by hand. It is recommended to use a table "
 "editor like <a href=\"https://www.tablesgenerator.com/markdown_tables\" rel="
 "\"noreferrer noopener\" target=\"_blank\">this one.</a>"
-msgstr ""
+msgstr "إنشاء جداول Markdown يدويًا أمر صعب. يُنصح باستخدام محرّر جداول مثل <a href=\"https://www.tablesgenerator.com/markdown_tables\" rel=\"noreferrer noopener\" target=\"_blank\">هذا</a>."
 
 #: .\cookbook\templates\markdown_info.html:155
 #: .\cookbook\templates\markdown_info.html:157
 #: .\cookbook\templates\markdown_info.html:171
 #: .\cookbook\templates\markdown_info.html:177
 msgid "Table"
-msgstr ""
+msgstr "جدول"
 
 #: .\cookbook\templates\markdown_info.html:155
 #: .\cookbook\templates\markdown_info.html:172
 msgid "Header"
-msgstr ""
+msgstr "عنوان"
 
 #: .\cookbook\templates\markdown_info.html:157
 #: .\cookbook\templates\markdown_info.html:178
 msgid "Cell"
-msgstr ""
+msgstr "خلية"
 
 #: .\cookbook\templates\no_groups_info.html:5
 #: .\cookbook\templates\no_groups_info.html:12
 msgid "No Permissions"
-msgstr ""
+msgstr "لا توجد صلاحيات"
 
 #: .\cookbook\templates\no_groups_info.html:17
 msgid "You do not have any groups and therefor cannot use this application."
-msgstr ""
+msgstr "ليس لديك أي مجموعات لذلك لا يمكنك استخدام هذا التطبيق."
 
 #: .\cookbook\templates\no_groups_info.html:18
 #: .\cookbook\templates\no_perm_info.html:15
 msgid "Please contact your administrator."
-msgstr ""
+msgstr "يرجى التواصل مع المدير لديك."
 
 #: .\cookbook\templates\no_perm_info.html:5
 #: .\cookbook\templates\no_perm_info.html:12
 msgid "No Permission"
-msgstr ""
+msgstr "لا توجد صلاحية"
 
 #: .\cookbook\templates\no_perm_info.html:15
 msgid ""
 "You do not have the required permissions to view this page or perform this "
 "action."
-msgstr ""
+msgstr "لا تملك الصلاحيات المطلوبة لعرض هذه الصفحة أو تنفيذ هذا الإجراء."
 
 #: .\cookbook\templates\offline.html:5
 msgid "Offline"
-msgstr ""
+msgstr "غير متصل"
 
 #: .\cookbook\templates\openid\login.html:27
 #: .\cookbook\templates\socialaccount\authentication_error.html:27
 msgid "Back"
-msgstr ""
+msgstr "رجوع"
 
 #: .\cookbook\templates\rest_framework\api.html:5
 msgid "Recipe Home"
-msgstr ""
+msgstr "الصفحة الرئيسية للوصفات"
 
 #: .\cookbook\templates\rest_framework\api.html:11
 msgid "API Documentation"
-msgstr ""
+msgstr "وثائق API"
 
 #: .\cookbook\templates\search_info.html:5
 #: .\cookbook\templates\search_info.html:9
 msgid "Search Settings"
-msgstr ""
+msgstr "إعدادات البحث"
 
 #: .\cookbook\templates\search_info.html:10
 msgid ""
@@ -1060,10 +1070,15 @@ msgid ""
 "only available if you are using Postgres for your database.\n"
 "    "
 msgstr ""
+"\n"
+"        إنشاء أفضل تجربة بحث أمر معقّد ويعتمد بشكل كبير على إعداداتك الشخصية.\n"
+"        تغيير أي من إعدادات البحث قد يكون له تأثير كبير على سرعة وجودة النتائج.\n"
+"        إعدادات طرق البحث وTrigrams والبحث بالنص الكامل متاحة فقط إذا كنت تستخدم Postgres كقاعدة بيانات.\n"
+"    "
 
 #: .\cookbook\templates\search_info.html:19
 msgid "Search Methods"
-msgstr ""
+msgstr "طرق البحث"
 
 #: .\cookbook\templates\search_info.html:23
 msgid ""
@@ -1079,6 +1094,11 @@ msgid ""
 "html#TEXTSEARCH-PARSING-QUERIES>Postgresql's website.</a>\n"
 "            "
 msgstr ""
+" \n"
+"            يحاول البحث بالنص الكامل تطبيع الكلمات المقدّمة لمطابقة المتغيرات الشائعة. مثلاً: 'forked' و 'forking' و 'forks' ستُطبَّع جميعًا إلى 'fork'.\n"
+"            هناك عدة طرق متاحة، موضّحة أدناه، تتحكّم في كيفية تفاعل سلوك البحث عند البحث عن عدة كلمات.\n"
+"            يمكن الاطّلاع على التفاصيل التقنية الكاملة حول كيفية عمل ذلك على <a href=https://www.postgresql.org/docs/current/textsearch-controls.html#TEXTSEARCH-PARSING-QUERIES>موقع Postgresql</a>.\n"
+"            "
 
 #: .\cookbook\templates\search_info.html:29
 msgid ""
@@ -1090,6 +1110,10 @@ msgid ""
 "selected for a full text search.\n"
 "            "
 msgstr ""
+" \n"
+"            تتجاهل عمليات البحث البسيطة علامات الترقيم والكلمات الشائعة مثل 'the' و 'a' و 'and'، وتعامل الكلمات المنفصلة على أنها مطلوبة.\n"
+"            البحث عن 'apple or flour' سيعيد أي وصفة تحتوي على كل من 'apple' و 'flour' في أي مكان من الحقول المختارة للبحث بالنص الكامل.\n"
+"            "
 
 #: .\cookbook\templates\search_info.html:34
 msgid ""
@@ -1101,6 +1125,10 @@ msgid ""
 "been selected for a full text search.\n"
 "            "
 msgstr ""
+" \n"
+"            تتجاهل عمليات البحث بالعبارة علامات الترقيم، لكنها تبحث عن جميع الكلمات بالترتيب الدقيق المُقدَّم.\n"
+"            البحث عن 'apple or flour' سيعيد فقط الوصفات التي تحتوي على العبارة الدقيقة 'apple or flour' في أي من الحقول المختارة للبحث بالنص الكامل.\n"
+"            "
 
 #: .\cookbook\templates\search_info.html:39
 msgid ""
@@ -1120,6 +1148,14 @@ msgid ""
 "recipe that has the word 'butter' in any field included.\n"
 "            "
 msgstr ""
+" \n"
+"            تحاكي عمليات بحث الويب الوظائف الموجودة في كثير من مواقع البحث على الإنترنت التي تدعم صيغة خاصة.\n"
+"            وضع علامات اقتباس حول عدة كلمات سيحوّلها إلى عبارة.\n"
+"            'or' يعني البحث عن الكلمة (أو العبارة) قبلها مباشرة أو الكلمة (أو العبارة) بعدها مباشرة.\n"
+"            '-' يعني البحث عن الوصفات التي لا تحتوي على الكلمة (أو العبارة) التي تأتي مباشرة بعدها.\n"
+"            مثلاً البحث عن 'apple pie' or cherry -butter سيعيد أي وصفة تحتوي على العبارة 'apple pie' أو الكلمة 'cherry'\n"
+"            في أي حقل مشمول بالبحث بالنص الكامل، لكنه يستبعد أي وصفة تحتوي على الكلمة 'butter' في أي حقل مشمول.\n"
+"            "
 
 #: .\cookbook\templates\search_info.html:48
 msgid ""
@@ -1128,6 +1164,9 @@ msgid ""
 "operators such as '|', '&' and '()'\n"
 "            "
 msgstr ""
+" \n"
+"            البحث الخام (Raw) مشابه للبحث على الويب، فيما عدا أنه يقبل علامات الترقيم كمعاملات مثل '|' و '&' و '()'\n"
+"            "
 
 #: .\cookbook\templates\search_info.html:59
 msgid ""
@@ -1143,10 +1182,15 @@ msgid ""
 "methods.\n"
 "            "
 msgstr ""
+" \n"
+"            طريقة أخرى للبحث تتطلّب أيضًا Postgresql هي البحث التقريبي أو تشابه Trigram. وTrigram هو مجموعة من ثلاثة أحرف متتالية.\n"
+"            مثلاً، البحث عن 'apple' سينشئ trigrams هي 'app' و 'ppl' و 'ple' وسيُولّد درجة لمدى تطابق الكلمات مع الـ trigrams المُولَّدة.\n"
+"            من فوائد البحث بالـ trigrams أن البحث عن 'sandwich' سيجد الكلمات المكتوبة بشكل خاطئ مثل 'sandwhich' التي ستفوتها الطرق الأخرى.\n"
+"            "
 
 #: .\cookbook\templates\search_info.html:69
 msgid "Search Fields"
-msgstr ""
+msgstr "حقول البحث"
 
 #: .\cookbook\templates\search_info.html:73
 msgid ""
@@ -1182,10 +1226,27 @@ msgid ""
 "full text results, it does match the trigram results.\n"
 "            "
 msgstr ""
+" \n"
+"            Unaccent حالة خاصة، إذ تتيح البحث في حقل ما 'بدون حركات' لكل نمط بحث، محاولةً تجاهل القيم ذات الحركات.\n"
+"            مثلاً عند تفعيل Unaccent لحقل 'الاسم'، أي بحث (يبدأ بـ، يحتوي على، trigram) سيحاول البحث مع تجاهل أحرف الحركات.\n"
+"\n"
+"            بالنسبة للخيارات الأخرى، يمكنك تفعيل البحث على أي أو كل الحقول وستُدمج معًا بافتراض 'OR'.\n"
+"            مثلاً تفعيل 'الاسم' لـ Starts With، و 'الاسم' و 'الوصف' للمطابقة الجزئية، و 'المكوّنات' و 'الكلمات المفتاحية' للبحث الكامل\n"
+"            والبحث عن 'apple' سيُنشئ بحثًا يعيد الوصفات التي:\n"
+"            - اسم الوصفة يبدأ بـ 'apple'\n"
+"            - أو اسم الوصفة يحتوي على 'apple'\n"
+"            - أو وصف الوصفة يحتوي على 'apple'\n"
+"            - أو الوصفة لها تطابق بحث نصي كامل ('apple' أو 'apples') في المكوّنات\n"
+"            - أو الوصفة لها تطابق بحث نصي كامل في الكلمات المفتاحية\n"
+"\n"
+"            دمج الكثير من الحقول مع الكثير من أنواع البحث قد يؤثّر سلبًا على الأداء، أو يُنتج نتائج مكررة، أو نتائج غير متوقعة.\n"
+"            مثلاً، تفعيل البحث التقريبي أو المطابقات الجزئية سيتداخل مع طرق بحث الويب.\n"
+"            البحث عن 'apple -pie' بالبحث التقريبي والبحث بالنص الكامل سيعيد وصفة Apple Pie. مع أنها غير مُضمَّنة في نتائج النص الكامل، إلا أنها تطابق نتائج الـ trigram.\n"
+"            "
 
 #: .\cookbook\templates\search_info.html:95
 msgid "Search Index"
-msgstr ""
+msgstr "فهرس البحث"
 
 #: .\cookbook\templates\search_info.html:99
 msgid ""
@@ -1199,86 +1260,91 @@ msgid ""
 "the management command 'python manage.py rebuildindex'\n"
 "            "
 msgstr ""
+" \n"
+"            يعتمد كلٌ من بحث Trigram والبحث بالنص الكامل على فهارس قاعدة البيانات لتعمل بكفاءة.\n"
+"            يمكنك إعادة بناء الفهارس على جميع الحقول من صفحة إدارة الوصفات باختيار جميع الوصفات وتشغيل 'rebuild index for selected recipes'.\n"
+"            يمكنك أيضًا إعادة بناء الفهارس من سطر الأوامر بتنفيذ أمر الإدارة 'python manage.py rebuildindex'.\n"
+"            "
 
 #: .\cookbook\templates\setup.html:6
 msgid "Cookbook Setup"
-msgstr ""
+msgstr "إعداد كتاب الوصفات"
 
 #: .\cookbook\templates\setup.html:14
 msgid "Setup"
-msgstr ""
+msgstr "الإعداد"
 
 #: .\cookbook\templates\setup.html:15
 msgid ""
 "To start using this application you must first create a superuser account."
-msgstr ""
+msgstr "لبدء استخدام هذا التطبيق يجب عليك أولاً إنشاء حساب مستخدم خارق."
 
 #: .\cookbook\templates\setup.html:20
 msgid "Create Superuser account"
-msgstr ""
+msgstr "إنشاء حساب مستخدم خارق"
 
 #: .\cookbook\templates\socialaccount\authentication_error.html:7
 #: .\cookbook\templates\socialaccount\authentication_error.html:23
 msgid "Social Network Login Failure"
-msgstr ""
+msgstr "فشل تسجيل الدخول عبر الشبكة الاجتماعية"
 
 #: .\cookbook\templates\socialaccount\authentication_error.html:25
 msgid ""
 "An error occurred while attempting to login via your social network account."
-msgstr ""
+msgstr "حدث خطأ أثناء محاولة تسجيل الدخول عبر حسابك على الشبكة الاجتماعية."
 
 #: .\cookbook\templates\socialaccount\authentication_error.html:30
 msgid "If this problem persists, please contact your administrator."
-msgstr ""
+msgstr "إذا استمرت هذه المشكلة، يرجى التواصل مع المدير لديك."
 
 #: .\cookbook\templates\socialaccount\connections.html:4
 #: .\cookbook\templates\socialaccount\connections.html:7
 msgid "Account Connections"
-msgstr ""
+msgstr "اتصالات الحساب"
 
 #: .\cookbook\templates\socialaccount\connections.html:10
 msgid ""
 "You can sign in to your account using any of the following third party\n"
 "            accounts:"
-msgstr ""
+msgstr "يمكنك تسجيل الدخول إلى حسابك باستخدام أي من حسابات الطرف الثالث التالية:"
 
 #: .\cookbook\templates\socialaccount\connections.html:44
 msgid ""
 "You currently have no social network accounts connected to this account."
-msgstr ""
+msgstr "ليس لديك حاليًا أي حسابات شبكات اجتماعية مرتبطة بهذا الحساب."
 
 #: .\cookbook\templates\socialaccount\connections.html:47
 msgid "Add a 3rd Party Account"
-msgstr ""
+msgstr "إضافة حساب طرف ثالث"
 
 #: .\cookbook\templates\socialaccount\login.html:5
 #: .\cookbook\templates\socialaccount\signup.html:5
 msgid "Signup"
-msgstr ""
+msgstr "إنشاء حساب"
 
 #: .\cookbook\templates\socialaccount\login.html:9
 #, python-format
 msgid "Connect %(provider)s"
-msgstr ""
+msgstr "الاتصال بـ %(provider)s"
 
 #: .\cookbook\templates\socialaccount\login.html:11
 #, python-format
 msgid "You are about to connect a new third party account from %(provider)s."
-msgstr ""
+msgstr "أنت على وشك ربط حساب طرف ثالث جديد من %(provider)s."
 
 #: .\cookbook\templates\socialaccount\login.html:13
 #, python-format
 msgid "Sign In Via %(provider)s"
-msgstr ""
+msgstr "تسجيل الدخول عبر %(provider)s"
 
 #: .\cookbook\templates\socialaccount\login.html:15
 #, python-format
 msgid "You are about to sign in using a third party account from %(provider)s."
-msgstr ""
+msgstr "أنت على وشك تسجيل الدخول باستخدام حساب طرف ثالث من %(provider)s."
 
 #: .\cookbook\templates\socialaccount\login.html:20
 msgid "Continue"
-msgstr ""
+msgstr "متابعة"
 
 #: .\cookbook\templates\socialaccount\signup.html:10
 #, python-format
@@ -1287,10 +1353,13 @@ msgid ""
 "        %(provider_name)s account to login to\n"
 "        %(site_name)s. As a final step, please complete the following form:"
 msgstr ""
+"أنت على وشك استخدام حسابك في\n"
+"        %(provider_name)s لتسجيل الدخول إلى\n"
+"        %(site_name)s. كخطوة أخيرة، يرجى إكمال النموذج التالي:"
 
 #: .\cookbook\templates\socialaccount\signup.html:32
 msgid "I accept the following"
-msgstr ""
+msgstr "أوافق على ما يلي"
 
 #: .\cookbook\templates\socialaccount\snippets\provider_list.html:23
 #: .\cookbook\templates\socialaccount\snippets\provider_list.html:31
@@ -1307,66 +1376,66 @@ msgstr ""
 #: .\cookbook\templates\socialaccount\snippets\provider_list.html:119
 #: .\cookbook\templates\socialaccount\snippets\provider_list.html:127
 msgid "Sign in using"
-msgstr ""
+msgstr "سجّل الدخول باستخدام"
 
 #: .\cookbook\templates\space_overview.html:6
 msgid "Overview"
-msgstr ""
+msgstr "نظرة عامة"
 
 #: .\cookbook\templates\space_overview.html:13
 msgid "Space"
-msgstr ""
+msgstr "مساحة"
 
 #: .\cookbook\templates\space_overview.html:17
 msgid ""
 "Recipes, foods, shopping lists and more are organized in spaces of one or "
 "more people."
-msgstr ""
+msgstr "تُنظَّم الوصفات والأطعمة وقوائم التسوّق وغيرها في مساحات لشخص واحد أو أكثر."
 
 #: .\cookbook\templates\space_overview.html:18
 msgid ""
 "You can either be invited into an existing space or create your own one."
-msgstr ""
+msgstr "يمكنك إما أن تُدعى إلى مساحة موجودة أو أن تنشئ مساحتك الخاصة."
 
 #: .\cookbook\templates\space_overview.html:25
 msgid "Your Spaces"
-msgstr ""
+msgstr "مساحاتك"
 
 #: .\cookbook\templates\space_overview.html:53
 msgid "Owner"
-msgstr ""
+msgstr "المالك"
 
 #: .\cookbook\templates\space_overview.html:73
 #: .\cookbook\templates\space_overview.html:83
 msgid "Join Space"
-msgstr ""
+msgstr "الانضمام إلى مساحة"
 
 #: .\cookbook\templates\space_overview.html:76
 msgid "Join an existing space."
-msgstr ""
+msgstr "انضم إلى مساحة موجودة."
 
 #: .\cookbook\templates\space_overview.html:78
 msgid ""
 "To join an existing space either enter your invite token or click on the "
 "invite link the space owner send you."
-msgstr ""
+msgstr "للانضمام إلى مساحة موجودة، أدخل رمز الدعوة الخاص بك أو انقر على رابط الدعوة الذي أرسله إليك مالك المساحة."
 
 #: .\cookbook\templates\space_overview.html:91
 #: .\cookbook\templates\space_overview.html:100
 msgid "Create Space"
-msgstr ""
+msgstr "إنشاء مساحة"
 
 #: .\cookbook\templates\space_overview.html:94
 msgid "Create your own recipe space."
-msgstr ""
+msgstr "أنشئ مساحة الوصفات الخاصة بك."
 
 #: .\cookbook\templates\space_overview.html:96
 msgid "Start your own recipe space and invite other users to it."
-msgstr ""
+msgstr "ابدأ مساحة الوصفات الخاصة بك وادعُ مستخدمين آخرين إليها."
 
 #: .\cookbook\templates\system.html:23
 msgid "System"
-msgstr ""
+msgstr "النظام"
 
 #: .\cookbook\templates\system.html:24
 msgid ""
@@ -1378,10 +1447,15 @@ msgid ""
 "recipes/releases\">here</a>.\n"
 "    "
 msgstr ""
+"\n"
+"        Tandoor Recipes هو تطبيق برمجي مجاني مفتوح المصدر. يمكن العثور عليه على\n"
+"        <a href=\"https://github.com/TandoorRecipes/recipes\">GitHub</a>.\n"
+"        يمكن العثور على سجلات التغييرات <a href=\"https://github.com/TandoorRecipes/recipes/releases\">هنا</a>.\n"
+"    "
 
 #: .\cookbook\templates\system.html:30
 msgid "System Information"
-msgstr ""
+msgstr "معلومات النظام"
 
 #: .\cookbook\templates\system.html:51
 msgid ""
@@ -1390,26 +1464,29 @@ msgid ""
 "script to generate version information (done automatically in docker).\n"
 "        "
 msgstr ""
+"\n"
+"            يجب تنفيذ <code>version.py</code> في سكربت التحديث لتوليد معلومات الإصدار (يتم ذلك تلقائيًا في docker).\n"
+"        "
 
 #: .\cookbook\templates\system.html:56
 msgid "Plugins"
-msgstr ""
+msgstr "الإضافات"
 
 #: .\cookbook\templates\system.html:67
 msgid "Media Serving"
-msgstr ""
+msgstr "خدمة الوسائط"
 
 #: .\cookbook\templates\system.html:68 .\cookbook\templates\system.html:82
 #: .\cookbook\templates\system.html:96 .\cookbook\templates\system.html:109
 #: .\cookbook\templates\system.html:123 .\cookbook\templates\system.html:134
 msgid "Warning"
-msgstr ""
+msgstr "تحذير"
 
 #: .\cookbook\templates\system.html:68 .\cookbook\templates\system.html:82
 #: .\cookbook\templates\system.html:96 .\cookbook\templates\system.html:109
 #: .\cookbook\templates\system.html:125 .\cookbook\templates\system.html:134
 msgid "Ok"
-msgstr ""
+msgstr "حسنًا"
 
 #: .\cookbook\templates\system.html:70
 msgid ""
@@ -1420,16 +1497,21 @@ msgid ""
 "            your installation.\n"
 "        "
 msgstr ""
+"خدمة ملفات الوسائط مباشرة باستخدام gunicorn/python <b>غير موصى بها</b>!\n"
+"            يرجى اتباع الخطوات الموصوفة\n"
+"            <a href=\"https://github.com/vabene1111/recipes/releases/tag/0.8.1\">هنا</a> لتحديث\n"
+"            تثبيتك.\n"
+"        "
 
 #: .\cookbook\templates\system.html:76 .\cookbook\templates\system.html:91
 #: .\cookbook\templates\system.html:104 .\cookbook\templates\system.html:115
 #: .\cookbook\views\views.py:179
 msgid "Everything is fine!"
-msgstr ""
+msgstr "كل شيء على ما يرام!"
 
 #: .\cookbook\templates\system.html:80
 msgid "Secret Key"
-msgstr ""
+msgstr "المفتاح السري"
 
 #: .\cookbook\templates\system.html:84
 msgid ""
@@ -1443,10 +1525,16 @@ msgid ""
 "file.\n"
 "        "
 msgstr ""
+"\n"
+"            لا يوجد <code>SECRET_KEY</code> مُهيّأ في ملف <code>.env</code>. عاد Django إلى المفتاح\n"
+"            القياسي\n"
+"            المرفق مع التثبيت وهو معروف للجميع وغير آمن! يرجى ضبط\n"
+"            <code>SECRET_KEY</code> في ملف الإعداد <code>.env</code>.\n"
+"        "
 
 #: .\cookbook\templates\system.html:94
 msgid "Debug Mode"
-msgstr ""
+msgstr "وضع التصحيح"
 
 #: .\cookbook\templates\system.html:98
 msgid ""
@@ -1458,10 +1546,14 @@ msgid ""
 "file.\n"
 "        "
 msgstr ""
+"\n"
+"            لا يزال هذا التطبيق يعمل في وضع التصحيح. على الأرجح هذا غير مطلوب. أوقف وضع التصحيح بضبط\n"
+"            <code>DEBUG=0</code> في ملف الإعداد <code>.env</code>.\n"
+"        "
 
 #: .\cookbook\templates\system.html:107
 msgid "Allowed Hosts"
-msgstr ""
+msgstr "المضيفين المسموح بهم"
 
 #: .\cookbook\templates\system.html:111
 msgid ""
@@ -1471,20 +1563,22 @@ msgid ""
 "this.\n"
 "        "
 msgstr ""
+"\n"
+"            المضيفون المسموح بهم مضبوطون للسماح بكل مضيف. قد يكون ذلك مقبولاً في بعض الإعدادات لكن يجب تجنّبه. يرجى مراجعة الوثائق بشأن هذا.\n"
+"        "
 
 #: .\cookbook\templates\system.html:118
 msgid "Database"
-msgstr ""
+msgstr "قاعدة البيانات"
 
 #: .\cookbook\templates\system.html:121
 msgid "Info"
-msgstr ""
+msgstr "معلومات"
 
 #: .\cookbook\templates\system.html:131 .\cookbook\templates\system.html:148
-#, fuzzy
 #| msgid "Use fractions"
 msgid "Migrations"
-msgstr "إستخدم الكسور"
+msgstr "عمليات الترحيل"
 
 #: .\cookbook\templates\system.html:137
 msgid ""
@@ -1497,10 +1591,15 @@ msgid ""
 "issue.\n"
 "        "
 msgstr ""
+"\n"
+"            يجب ألا تفشل عمليات الترحيل (Migrations) أبدًا!\n"
+"            عمليات الترحيل الفاشلة ستتسبب على الأرجح في عدم عمل أجزاء رئيسية من التطبيق بشكل صحيح.\n"
+"            إذا فشل ترحيل تأكد من أنك على آخر إصدار، وإن كنت كذلك فيرجى نشر سجل الترحيل والملخص أدناه في issue على GitHub.\n"
+"        "
 
 #: .\cookbook\templates\system.html:230
 msgid "Configured Providers"
-msgstr ""
+msgstr "المزوّدون المُهيّأون"
 
 #: .\cookbook\templates\system.html:239
 msgid "Name"
@@ -1508,481 +1607,479 @@ msgstr "الإسم"
 
 #: .\cookbook\templates\system.html:240 .\cookbook\templates\system.html:270
 msgid "Provider"
-msgstr ""
+msgstr "المزوّد"
 
 #: .\cookbook\templates\system.html:241
 msgid "Client ID"
-msgstr ""
+msgstr "معرّف العميل"
 
 #: .\cookbook\templates\system.html:243
 msgid "Linked Accounts"
-msgstr ""
+msgstr "الحسابات المرتبطة"
 
 #: .\cookbook\templates\system.html:259
 msgid "Recent Login Errors"
-msgstr ""
+msgstr "أخطاء تسجيل الدخول الأخيرة"
 
 #: .\cookbook\templates\system.html:269
 msgid "Time"
-msgstr ""
+msgstr "الوقت"
 
 #: .\cookbook\templates\system.html:271
 msgid "Error Code"
-msgstr ""
+msgstr "رمز الخطأ"
 
 #: .\cookbook\templates\system.html:272
 msgid "Details"
-msgstr ""
+msgstr "التفاصيل"
 
 #: .\cookbook\templates\system.html:286
 msgid "Errors are cached for 24 hours. Maximum 50 entries stored."
-msgstr ""
+msgstr "يتم تخزين الأخطاء في الذاكرة المؤقتة لمدة 24 ساعة. الحد الأقصى 50 إدخال."
 
 #: .\cookbook\templates\system.html:288
 msgid "No recent social login errors."
-msgstr ""
+msgstr "لا توجد أخطاء حديثة لتسجيل الدخول الاجتماعي."
 
 #: .\cookbook\templates\system.html:303
 msgid "False"
-msgstr ""
+msgstr "خطأ"
 
 #: .\cookbook\templates\system.html:303
 msgid "True"
-msgstr ""
+msgstr "صحيح"
 
 #: .\cookbook\templates\system.html:333
 msgid "Hide"
-msgstr ""
+msgstr "إخفاء"
 
 #: .\cookbook\templates\system.html:336
 msgid "Show"
-msgstr ""
+msgstr "إظهار"
 
 #: .\cookbook\templates\test2.html:6
 msgid "Export Recipes"
-msgstr ""
+msgstr "تصدير الوصفات"
 
 #: .\cookbook\templates\test2.html:14 .\cookbook\templates\test2.html:20
 msgid "Export"
-msgstr ""
+msgstr "تصدير"
 
 #: .\cookbook\templates\usersessions\usersession_list.html:5
 #: .\cookbook\templates\usersessions\usersession_list.html:8
 msgid "Sessions"
-msgstr ""
+msgstr "الجلسات"
 
 #: .\cookbook\templates\usersessions\usersession_list.html:9
-#, fuzzy
 #| msgid "The following e-mail addresses are associated with your account:"
 msgid "The following sessions are currently active on your account."
-msgstr "عنوان البريد الإلكتروني التالي مرتبط بحسابك:"
+msgstr "الجلسات التالية نشطة حاليًا على حسابك."
 
 #: .\cookbook\templates\usersessions\usersession_list.html:16
-#, fuzzy
 #| msgid "Starts With"
 msgid "Started At"
-msgstr "إبدأ بـ"
+msgstr "بدأ في"
 
 #: .\cookbook\templates\usersessions\usersession_list.html:17
 msgid "IP Address"
-msgstr ""
+msgstr "عنوان IP"
 
 #: .\cookbook\templates\usersessions\usersession_list.html:18
 msgid "Browser"
-msgstr ""
+msgstr "المتصفح"
 
 #: .\cookbook\templates\usersessions\usersession_list.html:20
 msgid "Last Seen"
-msgstr ""
+msgstr "آخر ظهور"
 
 #: .\cookbook\templates\usersessions\usersession_list.html:36
 msgid "Current"
-msgstr ""
+msgstr "الحالي"
 
 #: .\cookbook\templates\usersessions\usersession_list.html:45
 msgid "Sign Out Other Sessions"
-msgstr ""
+msgstr "تسجيل الخروج من الجلسات الأخرى"
 
 #: .\cookbook\views\api.py:205 .\cookbook\views\api.py:334
 msgid "Parameter updated_at incorrectly formatted"
-msgstr ""
+msgstr "المُعامل updated_at بصيغة غير صحيحة"
 
 #: .\cookbook\views\api.py:359 .\cookbook\views\api.py:497
 #, python-brace-format
 msgid "No {self.basename} with id {pk} exists"
-msgstr ""
+msgstr "لا يوجد {self.basename} بالمعرّف {pk}"
 
 #: .\cookbook\views\api.py:363
 msgid "Cannot merge with the same object!"
-msgstr ""
+msgstr "لا يمكن الدمج مع نفس الكائن!"
 
 #: .\cookbook\views\api.py:370
 #, python-brace-format
 msgid "No {self.basename} with id {target} exists"
-msgstr ""
+msgstr "لا يوجد {self.basename} بالمعرّف {target}"
 
 #: .\cookbook\views\api.py:375
 msgid "Cannot merge with child object!"
-msgstr ""
+msgstr "لا يمكن الدمج مع كائن فرعي!"
 
 #: .\cookbook\views\api.py:418
 #, python-brace-format
 msgid "{source.name} was merged successfully with {target.name}"
-msgstr ""
+msgstr "تم دمج {source.name} بنجاح مع {target.name}"
 
 #: .\cookbook\views\api.py:424
 #, python-brace-format
 msgid "An error occurred attempting to merge {source.name} with {target.name}"
-msgstr ""
+msgstr "حدث خطأ أثناء محاولة دمج {source.name} مع {target.name}"
 
 #: .\cookbook\views\api.py:506
 #, python-brace-format
 msgid "{child.name} was moved successfully to the root."
-msgstr ""
+msgstr "تم نقل {child.name} بنجاح إلى الجذر."
 
 #: .\cookbook\views\api.py:509 .\cookbook\views\api.py:527
 msgid "An error occurred attempting to move "
-msgstr ""
+msgstr "حدث خطأ أثناء محاولة النقل "
 
 #: .\cookbook\views\api.py:512
 msgid "Cannot move an object to itself!"
-msgstr ""
+msgstr "لا يمكن نقل كائن إلى نفسه!"
 
 #: .\cookbook\views\api.py:518
 #, python-brace-format
 msgid "No {self.basename} with id {parent} exists"
-msgstr ""
+msgstr "لا يوجد {self.basename} بالمعرّف {parent}"
 
 #: .\cookbook\views\api.py:524
 #, python-brace-format
 msgid "{child.name} was moved successfully to parent {parent.name}"
-msgstr ""
+msgstr "تم نقل {child.name} بنجاح إلى الأصل {parent.name}"
 
 #: .\cookbook\views\api.py:867
 msgid ""
 "If true also return empty entries, if false (default) only return entries "
 "with amount > 0."
-msgstr ""
+msgstr "إن كان true يُعيد أيضًا الإدخالات الفارغة، وإن كان false (افتراضي) يُعيد فقط الإدخالات بكمية > 0."
 
 #: .\cookbook\views\api.py:868
 msgid ""
 "Returns all entries with the same food as the given code. If code is given "
 "food parameter is ignored"
-msgstr ""
+msgstr "يُعيد جميع الإدخالات التي لها نفس الطعام مثل الرمز المُعطى. إذا أُعطي الرمز يتم تجاهل مُعامل الطعام."
 
 #: .\cookbook\views\api.py:869 .\cookbook\views\api.py:902
 msgid "Returns all entries with the given food id"
-msgstr ""
+msgstr "يُعيد جميع الإدخالات بمعرّف الطعام المُعطى"
 
 #: .\cookbook\views\api.py:870
 msgid "Returns all entries with the given inventory location id"
-msgstr ""
+msgstr "يُعيد جميع الإدخالات بمعرّف موقع المخزون المُعطى"
 
 #: .\cookbook\views\api.py:903
 msgid "Returns all entries with the given entry id"
-msgstr ""
+msgstr "يُعيد جميع الإدخالات بمعرّف الإدخال المُعطى"
 
 #: .\cookbook\views\api.py:1106
 #, python-brace-format
 msgid "{obj.name} was removed from the shopping list."
-msgstr ""
+msgstr "تمت إزالة {obj.name} من قائمة التسوّق."
 
 #: .\cookbook\views\api.py:1111 .\cookbook\views\api.py:1912
 #, python-brace-format
 msgid "{obj.name} was added to the shopping list."
-msgstr ""
+msgstr "تمت إضافة {obj.name} إلى قائمة التسوّق."
 
 #: .\cookbook\views\api.py:1228 .\cookbook\views\api.py:2030
 #: .\cookbook\views\api.py:2710 .\cookbook\views\api.py:2871
 msgid "You must select an AI provider to perform your request."
-msgstr ""
+msgstr "يجب اختيار مزوّد ذكاء اصطناعي لتنفيذ طلبك."
 
 #: .\cookbook\views\api.py:1235 .\cookbook\views\api.py:2037
 #: .\cookbook\views\api.py:2717 .\cookbook\views\api.py:2878
 msgid ""
 "You don't have any credits remaining to use AI or AI features are not "
 "enabled for your space."
-msgstr ""
+msgstr "لا يوجد لديك أي رصيد متبقٍّ لاستخدام الذكاء الاصطناعي أو أن ميزات الذكاء الاصطناعي غير مفعّلة في مساحتك."
 
 #: .\cookbook\views\api.py:1479
 msgid ""
 "Filter meal plans from date (inclusive). If nothing is given its today - 90 "
 "days."
-msgstr ""
+msgstr "تصفية خطط الوجبات بدءًا من تاريخ (شاملًا). إن لم يُعطَ شيء فالافتراضي اليوم - 90 يومًا."
 
 #: .\cookbook\views\api.py:1481
 msgid ""
 "Filter meal plans to date (inclusive). If nothing is given its today + 360 "
 "days."
-msgstr ""
+msgstr "تصفية خطط الوجبات حتى تاريخ (شاملًا). إن لم يُعطَ شيء فالافتراضي اليوم + 360 يومًا."
 
 #: .\cookbook\views\api.py:1484
 msgid "Filter meal plans with MealType ID. For multiple repeat parameter."
-msgstr ""
+msgstr "تصفية خطط الوجبات بمعرّف نوع الوجبة. لعدة قيم كرّر المُعامل."
 
 #: .\cookbook\views\api.py:1573
 msgid "No recipes found."
-msgstr ""
+msgstr "لم يتم العثور على وصفات."
 
 #: .\cookbook\views\api.py:1670
 msgid "ID of recipe a step is part of. For multiple repeat parameter."
-msgstr ""
+msgstr "معرّف الوصفة التي تنتمي إليها الخطوة. لعدة قيم كرّر المُعامل."
 
 #: .\cookbook\views\api.py:1672
 msgid "Query string matched (fuzzy) against object name."
-msgstr ""
+msgstr "نص الاستعلام يُطابق (تقريبيًا) اسم الكائن."
 
 #: .\cookbook\views\api.py:1708
 msgid ""
 "Query string matched (fuzzy) against recipe name. In the future also "
 "fulltext search."
-msgstr ""
+msgstr "نص الاستعلام يُطابق (تقريبيًا) اسم الوصفة. مستقبلاً سيشمل أيضًا البحث بالنص الكامل."
 
 #: .\cookbook\views\api.py:1710
 msgid ""
 "ID of keyword a recipe should have. For multiple repeat parameter. "
 "Equivalent to keywords_or"
-msgstr ""
+msgstr "معرّف الكلمة المفتاحية التي يجب أن تكون في الوصفة. لعدة قيم كرّر المُعامل. مكافئ لـ keywords_or"
 
 #: .\cookbook\views\api.py:1711
 msgid ""
 "Keyword IDs, repeat for multiple. Return recipes with any of the keywords"
-msgstr ""
+msgstr "معرّفات الكلمات المفتاحية، كرّر لعدة قيم. يُعيد الوصفات التي تحتوي على أي من الكلمات المفتاحية"
 
 #: .\cookbook\views\api.py:1712
 msgid ""
 "Keyword IDs, repeat for multiple. Return recipes with all of the keywords."
-msgstr ""
+msgstr "معرّفات الكلمات المفتاحية، كرّر لعدة قيم. يُعيد الوصفات التي تحتوي على كل الكلمات المفتاحية."
 
 #: .\cookbook\views\api.py:1713
 msgid ""
 "Keyword IDs, repeat for multiple. Exclude recipes with any of the keywords."
-msgstr ""
+msgstr "معرّفات الكلمات المفتاحية، كرّر لعدة قيم. يستبعد الوصفات التي تحتوي على أي من الكلمات المفتاحية."
 
 #: .\cookbook\views\api.py:1714
 msgid ""
 "Keyword IDs, repeat for multiple. Exclude recipes with all of the keywords."
-msgstr ""
+msgstr "معرّفات الكلمات المفتاحية، كرّر لعدة قيم. يستبعد الوصفات التي تحتوي على كل الكلمات المفتاحية."
 
 #: .\cookbook\views\api.py:1716
 msgid "ID of food a recipe should have. For multiple repeat parameter."
-msgstr ""
+msgstr "معرّف الطعام الذي يجب أن يكون في الوصفة. لعدة قيم كرّر المُعامل."
 
 #: .\cookbook\views\api.py:1717
 msgid "Food IDs, repeat for multiple. Return recipes with any of the foods"
-msgstr ""
+msgstr "معرّفات الأطعمة، كرّر لعدة قيم. يُعيد الوصفات التي تحتوي على أي من الأطعمة"
 
 #: .\cookbook\views\api.py:1718
 msgid "Food IDs, repeat for multiple. Return recipes with all of the foods."
-msgstr ""
+msgstr "معرّفات الأطعمة، كرّر لعدة قيم. يُعيد الوصفات التي تحتوي على كل الأطعمة."
 
 #: .\cookbook\views\api.py:1719
 msgid "Food IDs, repeat for multiple. Exclude recipes with any of the foods."
-msgstr ""
+msgstr "معرّفات الأطعمة، كرّر لعدة قيم. يستبعد الوصفات التي تحتوي على أي من الأطعمة."
 
 #: .\cookbook\views\api.py:1720
 msgid "Food IDs, repeat for multiple. Exclude recipes with all of the foods."
-msgstr ""
+msgstr "معرّفات الأطعمة، كرّر لعدة قيم. يستبعد الوصفات التي تحتوي على كل الأطعمة."
 
 #: .\cookbook\views\api.py:1722
 msgid "ID of book a recipe should be in. For multiple repeat parameter."
-msgstr ""
+msgstr "معرّف الكتاب الذي يجب أن تكون فيه الوصفة. لعدة قيم كرّر المُعامل."
 
 #: .\cookbook\views\api.py:1723
 msgid "Book IDs, repeat for multiple. Return recipes with any of the books"
-msgstr ""
+msgstr "معرّفات الكتب، كرّر لعدة قيم. يُعيد الوصفات التي تحتوي على أي من الكتب"
 
 #: .\cookbook\views\api.py:1724
 msgid "Book IDs, repeat for multiple. Return recipes with all of the books."
-msgstr ""
+msgstr "معرّفات الكتب، كرّر لعدة قيم. يُعيد الوصفات التي تحتوي على كل الكتب."
 
 #: .\cookbook\views\api.py:1725
 msgid "Book IDs, repeat for multiple. Exclude recipes with any of the books."
-msgstr ""
+msgstr "معرّفات الكتب، كرّر لعدة قيم. يستبعد الوصفات التي تحتوي على أي من الكتب."
 
 #: .\cookbook\views\api.py:1726
 msgid "Book IDs, repeat for multiple. Exclude recipes with all of the books."
-msgstr ""
+msgstr "معرّفات الكتب، كرّر لعدة قيم. يستبعد الوصفات التي تحتوي على كل الكتب."
 
 #: .\cookbook\views\api.py:1728
 msgid "ID of unit a recipe should have."
-msgstr ""
+msgstr "معرّف الوحدة التي يجب أن تكون في الوصفة."
 
 #: .\cookbook\views\api.py:1730
 msgid "Exact rating of recipe"
-msgstr ""
+msgstr "التقييم الدقيق للوصفة"
 
 #: .\cookbook\views\api.py:1731
 msgid "Rating a recipe should have or greater."
-msgstr ""
+msgstr "التقييم الذي يجب أن تحصل عليه الوصفة أو أعلى."
 
 #: .\cookbook\views\api.py:1732
 msgid "Rating a recipe should have or smaller."
-msgstr ""
+msgstr "التقييم الذي يجب أن تحصل عليه الوصفة أو أقل."
 
 #: .\cookbook\views\api.py:1734
 msgid "Filter recipes cooked X times."
-msgstr ""
+msgstr "تصفية الوصفات المطبوخة X مرة."
 
 #: .\cookbook\views\api.py:1735
 msgid "Filter recipes cooked X times or more."
-msgstr ""
+msgstr "تصفية الوصفات المطبوخة X مرة أو أكثر."
 
 #: .\cookbook\views\api.py:1736
 msgid "Filter recipes cooked X times or less."
-msgstr ""
+msgstr "تصفية الوصفات المطبوخة X مرة أو أقل."
 
 #: .\cookbook\views\api.py:1738
 msgid "Filter recipes created on the given date."
-msgstr ""
+msgstr "تصفية الوصفات المُنشأة في التاريخ المُعطى."
 
 #: .\cookbook\views\api.py:1739
 msgid "Filter recipes created on the given date or after."
-msgstr ""
+msgstr "تصفية الوصفات المُنشأة في التاريخ المُعطى أو بعده."
 
 #: .\cookbook\views\api.py:1740
 msgid "Filter recipes created on the given date or before."
-msgstr ""
+msgstr "تصفية الوصفات المُنشأة في التاريخ المُعطى أو قبله."
 
 #: .\cookbook\views\api.py:1742 .\cookbook\views\api.py:1743
 #: .\cookbook\views\api.py:1744
 msgid "Filter recipes updated on the given date."
-msgstr ""
+msgstr "تصفية الوصفات المُحدَّثة في التاريخ المُعطى."
 
 #: .\cookbook\views\api.py:1746
 msgid "Filter recipes last cooked on the given date or after."
-msgstr ""
+msgstr "تصفية الوصفات التي طُبخت آخر مرة في التاريخ المُعطى أو بعده."
 
 #: .\cookbook\views\api.py:1747
 msgid "Filter recipes last cooked on the given date or before."
-msgstr ""
+msgstr "تصفية الوصفات التي طُبخت آخر مرة في التاريخ المُعطى أو قبله."
 
 #: .\cookbook\views\api.py:1749 .\cookbook\views\api.py:1750
 msgid "Filter recipes lasts viewed on the given date."
-msgstr ""
+msgstr "تصفية الوصفات التي شُوهدت آخر مرة في التاريخ المُعطى."
 
 #: .\cookbook\views\api.py:1752
 msgid "Filter recipes for ones created by the given user ID"
-msgstr ""
+msgstr "تصفية الوصفات التي أنشأها معرّف المستخدم المُعطى"
 
 #: .\cookbook\views\api.py:1753
 msgid "If only internal recipes should be returned. [true/<b>false</b>]"
-msgstr ""
+msgstr "إن كان يجب إعادة الوصفات الداخلية فقط. [true/<b>false</b>]"
 
 #: .\cookbook\views\api.py:1754
 msgid "Returns the results in randomized order. [true/<b>false</b>]"
-msgstr ""
+msgstr "يُعيد النتائج بترتيب عشوائي. [true/<b>false</b>]"
 
 #: .\cookbook\views\api.py:1756
 msgid ""
 "Determines the order of the results. Options are: score,-score,name,-name,"
 "lastcooked,-lastcooked,rating,-rating,times_cooked,-times_cooked,created_at,-"
 "created_at,lastviewed,-lastviewed"
-msgstr ""
+msgstr "يحدّد ترتيب النتائج. الخيارات: score,-score,name,-name,lastcooked,-lastcooked,rating,-rating,times_cooked,-times_cooked,created_at,-created_at,lastviewed,-lastviewed"
 
 #: .\cookbook\views\api.py:1758
 msgid "Returns new results first in search results. [true/<b>false</b>]"
-msgstr ""
+msgstr "يُعيد النتائج الجديدة أولاً في نتائج البحث. [true/<b>false</b>]"
 
 #: .\cookbook\views\api.py:1759
 msgid ""
 "Returns the given number of recently viewed recipes before search results "
 "(if given)"
-msgstr ""
+msgstr "يُعيد العدد المُعطى من الوصفات المشاهَدة مؤخرًا قبل نتائج البحث (إن أُعطي)"
 
 #: .\cookbook\views\api.py:1760
 msgid "ID of a custom filter. Returns all recipes matched by that filter."
-msgstr ""
+msgstr "معرّف تصفية مخصصة. يُعيد جميع الوصفات التي تطابقها تلك التصفية."
 
 #: .\cookbook\views\api.py:1761
 msgid "Filter recipes that can be made with OnHand food. [true/<b>false</b>]"
-msgstr ""
+msgstr "تصفية الوصفات التي يمكن إعدادها بالأطعمة المتوفرة. [true/<b>false</b>]"
 
 #: .\cookbook\views\api.py:1762
 msgid "Include child keywords and foods in search results. [<b>true</b>/false]"
-msgstr ""
+msgstr "تضمين الكلمات المفتاحية والأطعمة الفرعية في نتائج البحث. [<b>true</b>/false]"
 
 #: .\cookbook\views\api.py:2147
 msgid ""
 "Return the PropertyTypes matching the property category.  Repeat for "
 "multiple."
-msgstr ""
+msgstr "يُعيد أنواع الخصائص المطابقة لفئة الخصائص. كرّر لعدة قيم."
 
 #: .\cookbook\views\api.py:2178 .\cookbook\views\api.py:2256
 msgid "Returns only entries associated with the given mealplan id"
-msgstr ""
+msgstr "يُعيد فقط الإدخالات المرتبطة بمعرّف خطة الوجبات المُعطى"
 
 #: .\cookbook\views\api.py:2254
 msgid ""
 "Returns only elements updated after the given timestamp in ISO 8601 format."
-msgstr ""
+msgstr "يُعيد فقط العناصر المُحدَّثة بعد الطابع الزمني المُعطى بصيغة ISO 8601."
 
 #: .\cookbook\views\api.py:2454
 msgid ""
 "Return the Automations matching the automation type.  Repeat for multiple."
-msgstr ""
+msgstr "يُعيد عمليات الأتمتة المطابقة لنوع الأتمتة. كرّر لعدة قيم."
 
 #: .\cookbook\views\api.py:2471
 msgid ""
 "Text field to store data that gets carried over to the UserSpace created "
 "from the InviteLink"
-msgstr ""
+msgstr "حقل نصي لتخزين بيانات تُنقل إلى UserSpace المُنشأة من رابط الدعوة"
 
 #: .\cookbook\views\api.py:2472
 msgid "Only return InviteLinks that have not been used yet."
-msgstr ""
+msgstr "إعادة روابط الدعوة التي لم تُستخدم بعد فقط."
 
 #: .\cookbook\views\api.py:2499
 msgid "Return the CustomFilters matching the model type.  Repeat for multiple."
-msgstr ""
+msgstr "يُعيد التصفيات المخصصة المطابقة لنوع النموذج. كرّر لعدة قيم."
 
 #: .\cookbook\views\api.py:2599
 msgid "Nothing to do."
-msgstr ""
+msgstr "لا شيء للقيام به."
 
 #: .\cookbook\views\api.py:2644
 #, python-format
 msgid ""
 "The requested page could not be loaded. The server returned %(status_code)s."
-msgstr ""
+msgstr "تعذّر تحميل الصفحة المطلوبة. أعاد الخادم %(status_code)s."
 
 #: .\cookbook\views\api.py:2652
 msgid "Connection Refused."
-msgstr ""
+msgstr "تم رفض الاتصال."
 
 #: .\cookbook\views\api.py:2656
 msgid "Bad URL Schema."
-msgstr ""
+msgstr "مخطط رابط غير صالح."
 
 #: .\cookbook\views\api.py:2681
 msgid "No usable data could be found."
-msgstr ""
+msgstr "لم يتم العثور على بيانات قابلة للاستخدام."
 
 #: .\cookbook\views\api.py:2950 .\cookbook\views\api.py:3119
 msgid "File is above space limit"
-msgstr ""
+msgstr "حجم الملف يتجاوز حد المساحة"
 
 #: .\cookbook\views\api.py:2973 .\cookbook\views\api.py:3136
 msgid "Importing is not implemented for this provider"
-msgstr ""
+msgstr "الاستيراد غير مُنفَّذ لهذا المزوّد"
 
 #: .\cookbook\views\api.py:3002
 msgid ""
 "PDF export is no longer available. Use your browser's print function (Ctrl"
 "+P) to save recipes as PDF."
-msgstr ""
+msgstr "تصدير PDF لم يعد متاحًا. استخدم وظيفة الطباعة في متصفحك (Ctrl+P) لحفظ الوصفات بصيغة PDF."
 
 #: .\cookbook\views\api.py:3335
 msgid "This feature is not yet available in the hosted version of tandoor!"
-msgstr ""
+msgstr "هذه الميزة غير متاحة بعد في النسخة المُستضافة من tandoor!"
 
 #: .\cookbook\views\api.py:3356
 msgid "Sync successful!"
-msgstr ""
+msgstr "تمت المزامنة بنجاح!"
 
 #: .\cookbook\views\api.py:3359
 msgid "Error synchronizing with Storage"
-msgstr ""
+msgstr "خطأ في المزامنة مع التخزين"
 
 #: .\cookbook\views\views.py:92
 msgid "This feature is not available in the demo version!"
@@ -1992,72 +2089,71 @@ msgstr "هذه الميزة غير موجودة في النسخة التجريب
 msgid ""
 "You have successfully created your own recipe space. Start by adding some "
 "recipes or invite other people to join you."
-msgstr ""
+msgstr "لقد أنشأت بنجاح مساحة الوصفات الخاصة بك. ابدأ بإضافة بعض الوصفات أو ادعُ آخرين للانضمام إليك."
 
 #: .\cookbook\views\views.py:182
 #, python-format
 msgid "PostgreSQL %(v)s is deprecated.  Upgrade to a fully supported version!"
-msgstr ""
+msgstr "إصدار PostgreSQL %(v)s مُهجَر. قم بالترقية إلى إصدار مدعوم بالكامل!"
 
 #: .\cookbook\views\views.py:185
 #, python-format
 msgid "You are running PostgreSQL %(v1)s.  PostgreSQL %(v2)s is recommended"
-msgstr ""
+msgstr "أنت تشغّل PostgreSQL %(v1)s. الموصى به هو PostgreSQL %(v2)s"
 
 #: .\cookbook\views\views.py:189
 msgid "Unable to determine PostgreSQL version."
-msgstr ""
+msgstr "تعذّر تحديد إصدار PostgreSQL."
 
 #: .\cookbook\views\views.py:193
 msgid ""
 "This application is not running with a Postgres database backend. This is ok "
 "but not recommended as some features only work with postgres databases."
-msgstr ""
+msgstr "هذا التطبيق لا يعمل مع قاعدة بيانات Postgres. هذا مقبول لكن غير موصى به لأن بعض الميزات تعمل فقط مع قواعد بيانات postgres."
 
 #: .\cookbook\views\views.py:354
 msgid ""
 "The setup page can only be used to create the first "
 "user!                     If you have forgotten your superuser credentials "
 "please consult the django documentation on how to reset passwords."
-msgstr ""
+msgstr "يمكن استخدام صفحة الإعداد فقط لإنشاء المستخدم الأول!                     إذا نسيت بيانات اعتماد المستخدم الخارق فيرجى الرجوع إلى وثائق django حول كيفية إعادة تعيين كلمات المرور."
 
 #: .\cookbook\views\views.py:362
 msgid "Passwords dont match!"
-msgstr ""
+msgstr "كلمات المرور غير متطابقة!"
 
 #: .\cookbook\views\views.py:370
 msgid "User has been created, please login!"
-msgstr ""
+msgstr "تم إنشاء المستخدم، يرجى تسجيل الدخول!"
 
 #: .\cookbook\views\views.py:413
 msgid ""
 "Reporting share links is not enabled for this instance. Please notify the "
 "page administrator to report problems."
-msgstr ""
+msgstr "الإبلاغ عن روابط المشاركة غير مفعّل في هذه النسخة. يرجى إخطار مدير الصفحة للإبلاغ عن المشاكل."
 
 #: .\cookbook\views\views.py:418
 msgid ""
 "Recipe sharing link has been disabled! For additional information please "
 "contact the page administrator."
-msgstr ""
+msgstr "تم تعطيل رابط مشاركة الوصفة! لمزيد من المعلومات يرجى التواصل مع مدير الصفحة."
 
 #: .\cookbook\views\views.py:444
 msgid "Manage recipes, shopping list, meal plans and more."
-msgstr ""
+msgstr "إدارة الوصفات وقوائم التسوّق وخطط الوجبات والمزيد."
 
 #: .\cookbook\views\views.py:458 .\cookbook\views\views.py:459
 msgid "Plan"
-msgstr ""
+msgstr "الخطة"
 
 #: .\cookbook\views\views.py:460
 msgid "View your meal Plan"
-msgstr ""
+msgstr "عرض خطة وجباتك"
 
 #: .\cookbook\views\views.py:479
-#, fuzzy
 #| msgid "Users with whom to share shopping lists."
 msgid "View your shopping lists"
-msgstr "المستخدمون الذين يمكن مشاركة قوائم التسوق معهم."
+msgstr "عرض قوائم التسوّق لديك"
 
 #~ msgid ""
 #~ "Both fields are optional. If none are given the username will be "
@@ -2066,130 +2162,172 @@ msgstr "المستخدمون الذين يمكن مشاركة قوائم الت�
 #~ "كلا الحقلين اختيارية. إذا لم يتم كتابة أي منها فسيتم عرض اسم المستخدم "
 #~ "بدلاً من ذلك"
 
+
 #~ msgid "Keywords"
 #~ msgstr "الكلمات الدالة"
+
 
 #~ msgid "Preparation time in minutes"
 #~ msgstr "وقت التحضير بالدقائق"
 
+
 #~ msgid "Waiting time (cooking/baking) in minutes"
 #~ msgstr "مدة الانتظار (الطبخ / الخبز) بالدقائق"
+
 
 #~ msgid "Path"
 #~ msgstr "المسار"
 
+
 #~ msgid "Storage UID"
 #~ msgstr "معرف وحدة التخزين الفريد"
+
 
 #~ msgid "Add your comment: "
 #~ msgstr "أضف تعليقك: "
 
+
 #~ msgid "Leave empty for dropbox and enter app password for nextcloud."
 #~ msgstr "اتركه فارغًا لـ dropbox وأدخل كلمة المرور لـ nextcloud."
+
 
 #~ msgid "Leave empty for nextcloud and enter api token for dropbox."
 #~ msgstr "اتركه فارغًا لـ nextcloud وأدخل الـ token للـ API لـ dropbox."
 
+
 #~ msgid "Storage"
 #~ msgstr "وحدة التخزين"
+
 
 #~ msgid "Active"
 #~ msgstr "فعال"
 
+
 #~ msgid "Search String"
 #~ msgstr "دالة البحث"
+
 
 #~ msgid "File ID"
 #~ msgstr "معرف الملف"
 
+
 #~ msgid "Search Method"
 #~ msgstr "طريقة البحث"
+
 
 #~ msgid "Partial Match"
 #~ msgstr "تطابق جزئي"
 
+
 #~ msgid "Fuzzy Search"
 #~ msgstr "بحث غير محصور"
+
 
 #~ msgid "Full Text"
 #~ msgstr "نص كامل"
 
+
 #~ msgid "Delete"
 #~ msgstr "حذف"
+
 
 #~ msgid "Settings"
 #~ msgstr "إعدادات"
 
+
 #~ msgid "Email"
 #~ msgstr "البريد الإلكتروني"
+
 
 #~ msgid "Password"
 #~ msgstr "كلمة المرور"
 
+
 #~ msgid "Units"
 #~ msgstr "الوحدات"
+
 
 #~ msgid "Automations"
 #~ msgstr "الأتمتات"
 
+
 #~ msgid "Files"
 #~ msgstr "الملفات"
+
 
 #~ msgid "Batch Edit"
 #~ msgstr "تعديل جماعي"
 
+
 #~ msgid "Edit"
 #~ msgstr "تعديل"
+
 
 #~ msgid "New"
 #~ msgstr "جديد"
 
+
 #~ msgid "Comments"
 #~ msgstr "التعليقات"
+
 
 #, fuzzy
 #~| msgid "This feature is not available in the demo version!"
 #~ msgid "This feature is not enabled by the server admin!"
 #~ msgstr "هذه الميزة غير موجودة في النسخة التجريبية!"
 
+
 #~ msgid "Ingredients"
 #~ msgstr "المقادير"
+
 
 #~ msgid "Default unit"
 #~ msgstr "الوحدة الإفتراضية"
 
+
 #~ msgid "Use KJ"
 #~ msgstr "إستخدم الكيلو جول"
+
 
 #~ msgid "Theme"
 #~ msgstr "السمة"
 
+
 #~ msgid "Navbar color"
 #~ msgstr "لون شريط التنقل"
+
 
 #~ msgid "Sticky navbar"
 #~ msgstr "شريط تنقل ثابت"
 
+
 #~ msgid "Default page"
 #~ msgstr "الصفحة الإفتراضية"
+
 
 #~ msgid "Show recent recipes"
 #~ msgstr "عرض الوصفات الحديثة"
 
+
 #~ msgid "Search style"
 #~ msgstr "أسلوب البحث"
+
 
 #~ msgid "Plan sharing"
 #~ msgstr "مشاركة الخطة"
 
+
 #~ msgid "Ingredient decimal places"
 #~ msgstr "المنازل العشرية للمقدار"
+
 
 #~ msgid "Shopping list auto sync period"
 #~ msgstr "فترة المزامنة التلقائية لقائمة التسوق"
 
+
 #~ msgid "Left-handed mode"
 #~ msgstr "وضع اليد اليسرى"
+
 
 #~ msgid ""
 #~ "Color of the top navigation bar. Not all colors work with all themes, "
@@ -2197,9 +2335,11 @@ msgstr "المستخدمون الذين يمكن مشاركة قوائم الت�
 #~ msgstr ""
 #~ "لون شريط التنقل العلوي. كل الألوان لا تعمل مع جميع السمات ، جربها لتعرف!"
 
+
 #~ msgid ""
 #~ "Default Unit to be used when inserting a new ingredient into a recipe."
 #~ msgstr "الوحدة الافتراضية التي ستسخدم عند إدخال مكون جديد في الوصفة."
+
 
 #~ msgid ""
 #~ "Enables support for fractions in ingredient amounts (e.g. convert "
@@ -2208,23 +2348,29 @@ msgstr "المستخدمون الذين يمكن مشاركة قوائم الت�
 #~ "إتاحة دعم الكسور في كميات المقادير (على سبيل المثال ، تحويل الكسور "
 #~ "العشرية إلى كسور تلقائيًا)"
 
+
 #~ msgid "Display nutritional energy amounts in joules instead of calories"
 #~ msgstr "عرض كميات الطاقة الغذائية بالجول بدلاً من السعرات الحرارية"
+
 
 #~ msgid ""
 #~ "Users with whom newly created meal plans should be shared by default."
 #~ msgstr ""
 #~ "المستخدمون الذين ستشارك خطط وجباتهم التي أنشاؤها حديثًا بشكل افتراضي."
 
+
 #~ msgid "Show recently viewed recipes on search page."
 #~ msgstr "عرض الوصفات التي تمت مشاهدتها مؤخراً على صفحة البحث."
+
 
 #~ msgid "Number of decimals to round ingredients."
 #~ msgstr "عدد الكسور العشرية لتقريب المكونات."
 
+
 #~ msgid ""
 #~ "If you want to be able to create and see comments underneath recipes."
 #~ msgstr "إذا كنت تريد إنشاء ورؤية التعليقات أسفل الوصفات."
+
 
 #~ msgid ""
 #~ "Setting to 0 will disable auto sync. When viewing a shopping list the "
@@ -2237,32 +2383,42 @@ msgstr "المستخدمون الذين يمكن مشاركة قوائم الت�
 #~ "هذه الخاصية مفيدة عند التسوق مع عدة أشخاص ولكن قد تستخدم القليل من بيانات "
 #~ "الجوال. إذا كانت أقل من حد الوضع الحالي فسيتم إعادة تعيينها عند الحفظ."
 
+
 #~ msgid "Makes the navbar stick to the top of the page."
 #~ msgstr "يجعل شريط التنقل يثبت بأعلى الصفحة."
+
 
 #~ msgid "Automatically add meal plan ingredients to shopping list."
 #~ msgstr "أضف مقادير خطة الوجبة تلقائيًا إلى قائمة التسوق."
 
+
 #~ msgid "Exclude ingredients that are on hand."
 #~ msgstr "استبعاد المقادير الموجودة في متناول اليد."
+
 
 #~ msgid "Will optimize the UI for use with your left hand."
 #~ msgstr "سيعمل على تحسين واجهة المستخدم لاستخدامها بيدك اليسرى."
 
+
 #~ msgid "You must provide at least a recipe or a title."
 #~ msgstr "يجب عليك تقديم وصفة أو عنوان على الأقل."
+
 
 #~ msgid "Share Shopping List"
 #~ msgstr "مشاركة قائمة التسوق"
 
+
 #~ msgid "Autosync"
 #~ msgstr "مزامنة آلية"
+
 
 #~ msgid "Auto Add Meal Plan"
 #~ msgstr "إضافة خطة الوجبة تلقائيًا"
 
+
 #~ msgid "Recent Days"
 #~ msgstr "الأيام الأخيرة"
+
 
 #~ msgid "A user is required"
 #~ msgstr "لابد من وجود مستخدم"
